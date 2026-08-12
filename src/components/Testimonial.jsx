@@ -6,20 +6,20 @@ import { motion } from "motion/react";
 const Testimonial = () => {
   const testimonials = [
     {
-      name: "Aarav Sharma",
-      location: "Mumbai, India",
+      name: "Nadia Rahman",
+      location: "Dhaka, Bangladesh",
       testimonial:
         "The entire rental experience was smooth and hassle-free. Highly impressed with the service quality!",
     },
     {
-      name: "Priya Iyer",
-      location: "Chennai, India",
+      name: "Samiul Karim",
+      location: "Chattogram, Bangladesh",
       testimonial:
         "Excellent cars and even better customer support! They made my trip extremely comfortable.",
     },
     {
-      name: "Rohit Verma",
-      location: "Delhi, India",
+      name: "Farhana Akter",
+      location: "Sylhet, Bangladesh",
       testimonial:
         "Reliable, affordable, and premium quality service. I recommend them to everyone looking for car rentals.",
     },
